@@ -95,3 +95,9 @@ jobs:
       with:
         name: winlator-fusion-gamenative-edition
         path: app/build/outputs/apk/debug/*.apk
+
+
+    - name: Fix Asset Permissions
+      run: |
+        # Даем полные права на чтение для всех файлов внутри assets
+        chmod -R 755 app/src/main/assets/
